@@ -1,0 +1,183 @@
+/* ==========================================================================
+   Pure Wood Furniture — Progressive Responsive Stylesheet
+   Breakpoints: 640px (Small Tablet), 768px (Tablet), 1024px (Desktop), 1240px (Wide)
+   ========================================================================== */
+
+/* Small Tablets & Large Phones (>= 640px) */
+@media (min-width: 640px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .craft-pillars {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .modal__grid {
+    grid-template-columns: 1fr 1.05fr;
+    align-items: center;
+    gap: 0;
+  }
+
+  .modal__body {
+    padding: 2rem;
+  }
+}
+
+/* Tablets (>= 768px) */
+@media (min-width: 768px) {
+  :root {
+    --space-section: 5.25rem;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+  }
+
+  .testimonial-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1.3fr;
+  }
+
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+/* Desktops (>= 1024px) */
+@media (min-width: 1024px) {
+  :root {
+    --space-section: 6.25rem;
+  }
+
+  /* Desktop Primary Navigation replaces mobile drawer button */
+  .mobile-menu-toggle {
+    display: none;
+  }
+
+  .main-nav {
+    display: block;
+  }
+
+  .main-nav__list {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .main-nav__list a {
+    position: relative;
+    font-size: 0.86rem;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    color: var(--color-charcoal);
+    padding-block: 0.25rem;
+  }
+
+  .main-nav__list a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -2px;
+    height: 1.5px;
+    background-color: var(--color-walnut);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s var(--ease-luxury);
+  }
+
+  .main-nav__list a:hover::after {
+    transform: scaleX(1);
+  }
+
+  /* Hero Asymmetric Split */
+  .hero {
+    padding-block: 3.5rem 5.5rem;
+  }
+
+  .hero__grid {
+    grid-template-columns: 0.95fr 1.15fr;
+    gap: 3.5rem;
+  }
+
+  .hero__floating-card {
+    position: absolute;
+    left: -2rem;
+    bottom: 1.75rem;
+    margin-top: 0;
+    min-width: 265px;
+    box-shadow: var(--shadow-soft);
+  }
+
+  /* Section Header Split */
+  .section-header--split {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+
+  .section-header--split .filter-tabs {
+    margin-top: 0;
+  }
+
+  /* 3-Column & 4-Column Product Grids */
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.75rem;
+  }
+
+  .product-grid--bestsellers {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.4rem;
+  }
+
+  /* Smooth Hover Quick-Actions on Desktop Devices with Pointer */
+  @media (hover: hover) {
+    .product-card__quick-actions {
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.3s var(--ease-luxury), transform 0.3s var(--ease-luxury);
+    }
+
+    .product-card:hover .product-card__quick-actions,
+    .product-card:focus-within .product-card__quick-actions {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* About Split */
+  .about-grid {
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: 4.5rem;
+  }
+
+  /* Contact Split */
+  .contact-grid {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 4rem;
+  }
+
+  .contact-form {
+    padding: 2.25rem;
+  }
+}
+
+/* Large Screens (>= 1240px) */
+@media (min-width: 1240px) {
+  .product-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

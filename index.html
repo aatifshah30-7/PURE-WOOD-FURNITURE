@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Pure Wood Furniture — Handcrafted solid teak, walnut, and sheesham furniture designed for modern homes in Mumbai. Free white-glove delivery across Mumbai."
+  >
+  <title>Pure Wood Furniture | Handcrafted Solid Wood Furniture — Mumbai</title>
+
+  <!-- Google Fonts: Cormorant Garamond (editorial serif) + Plus Jakarta Sans (clean UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Modular Stylesheets (Mobile-First Base + Responsive Breakpoints) -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================
+       1. ANNOUNCEMENT BAR
+       ========================================================= -->
+  <div class="announcement-bar" id="announcement-bar" role="region" aria-label="Store announcements">
+    <div class="container announcement-bar__inner">
+      <p class="announcement-bar__text">
+        Complimentary White-Glove Delivery &amp; Assembly Across Mumbai · 10-Year Solid Timber Warranty
+      </p>
+      <button
+        type="button"
+        class="announcement-bar__close"
+        id="close-announcement"
+        aria-label="Dismiss announcement"
+      >
+        &times;
+      </button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       2. NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <!-- Mobile Menu Trigger -->
+      <button
+        type="button"
+        class="icon-btn mobile-menu-toggle"
+        id="mobile-menu-open"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav-drawer"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" />
+        </svg>
+      </button>
+
+      <!-- Brand Logo -->
+      <a href="#top" class="brand-logo" aria-label="Pure Wood Furniture Home">
+        <img src="assets/icons/logo-mark.svg" alt="" class="brand-logo__mark" width="32" height="32">
+        <span class="brand-logo__text">
+          <strong>Pure Wood</strong>
+          <small>Furniture · Mumbai</small>
+        </span>
+      </a>
+
+      <!-- Desktop Primary Navigation -->
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul class="main-nav__list">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#featured">Collection</a></li>
+          <li><a href="#best-sellers">Best Sellers</a></li>
+          <li><a href="#about">Craftsmanship</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Utility Actions -->
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="search-open"
+          aria-label="Search furniture"
+          aria-expanded="false"
+          aria-controls="search-overlay"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="M20 20l-3.8-3.8" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn cart-toggle"
+          id="cart-open"
+          aria-label="Open shopping bag"
+          aria-expanded="false"
+          aria-controls="cart-drawer"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 7h12l1 13H5L6 7z" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Search Bar Overlay -->
+    <div class="search-overlay" id="search-overlay" hidden>
+      <div class="container search-overlay__inner">
+        <label for="search-input" class="sr-only">Search solid wood furniture</label>
+        <input
+          type="search"
+          id="search-input"
+          class="search-overlay__input"
+          placeholder="Search teak sofa, walnut dining table, desk, bed..."
+          autocomplete="off"
+        >
+        <button type="button" class="btn btn--text" id="search-clear" hidden>Clear</button>
+        <button type="button" class="icon-btn" id="search-close" aria-label="Close search">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         3. HERO SECTION
+         ========================================================= -->
+    <section class="hero" id="top" aria-label="Hero showcase">
+      <div class="container hero__grid">
+        <div class="hero__content" data-reveal>
+          <span class="eyebrow">Handcrafted in Solid Timber · Mumbai Studio</span>
+          <h1 class="hero__title">
+            Quiet Luxury,<br>
+            Carved from <em>Pure Wood.</em>
+          </h1>
+          <p class="hero__subtitle">
+            Heirloom solid Burmese teak, Indian walnut, and seasoned sheesham furniture—crafted
+            with traditional joinery and natural plant oils for serene Mumbai homes.
+          </p>
+          <div class="hero__cta-group">
+            <a href="#featured" class="btn btn--primary">Explore Collection</a>
+            <a href="#contact" class="btn btn--outline">Book Studio Visit</a>
+          </div>
+          <dl class="hero__stats">
+            <div>
+              <dt>100%</dt>
+              <dd>Solid Kiln-Dried Timber</dd>
+            </div>
+            <div>
+              <dt>10 Yr</dt>
+              <dd>Structural Craft Warranty</dd>
+            </div>
+            <div>
+              <dt>Mumbai</dt>
+              <dd>White-Glove Home Setup</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__media" data-reveal>
+          <div class="hero__image-frame">
+            <img
+              src="assets/images/hero-living.webp"
+              alt="Sunlit Mumbai luxury minimalist living room featuring a solid walnut sofa and round timber coffee table"
+              width="1280"
+              height="720"
+            >
+          </div>
+          <div class="hero__floating-card">
+            <span class="hero__floating-label">Featured Living Set</span>
+            <strong>Aarav Solid Teak 3-Seater</strong>
+            <span>Starting ₹1,28,000 · Ready to Order</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. SHOP BY CATEGORY
+         ========================================================= -->
+    <section class="section section--tinted" id="categories" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow">Curated Spaces</span>
+            <h2 class="section-title" id="categories-heading">Shop by Category</h2>
+          </div>
+          <p class="section-lead">
+            Select a room below to filter our handcrafted solid wood collection.
+          </p>
+        </div>
+
+        <div class="category-grid" id="category-grid">
+          <!-- Populated dynamically from js/products.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. FEATURED FURNITURE PRODUCTS
+         ========================================================= -->
+    <section class="section" id="featured" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header section-header--split" data-reveal>
+          <div>
+            <span class="eyebrow">Signature Catalog</span>
+            <h2 class="section-title" id="featured-heading">Featured Furniture</h2>
+          </div>
+
+          <!-- Interactive Category Filter Tabs -->
+          <div class="filter-tabs" id="filter-tabs" role="tablist" aria-label="Filter furniture by room">
+            <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">
+              All Pieces
+            </button>
+            <button type="button" class="filter-tab" data-filter="living" role="tab" aria-selected="false">
+              Living Room
+            </button>
+            <button type="button" class="filter-tab" data-filter="dining" role="tab" aria-selected="false">
+              Dining
+            </button>
+            <button type="button" class="filter-tab" data-filter="bedroom" role="tab" aria-selected="false">
+              Bedroom
+            </button>
+            <button type="button" class="filter-tab" data-filter="office" role="tab" aria-selected="false">
+              Home Office
+            </button>
+          </div>
+        </div>
+
+        <p class="catalog-status" id="catalog-status" aria-live="polite"></p>
+
+        <div class="product-grid" id="featured-grid">
+          <!-- Populated dynamically from js/products.js -->
+        </div>
+
+        <div class="empty-state" id="catalog-empty" hidden>
+          <p>No furniture pieces matched your search or selected category.</p>
+          <button type="button" class="btn btn--outline" id="reset-filters">Show All Pieces</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. BEST SELLERS
+         ========================================================= -->
+    <section class="section section--tinted" id="best-sellers" aria-labelledby="bestsellers-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow">Most Loved in Mumbai</span>
+            <h2 class="section-title" id="bestsellers-heading">Best Sellers</h2>
+          </div>
+          <p class="section-lead">
+            Our highest-rated solid timber pieces, ordered most often for South Mumbai, Bandra, and Powai residences.
+          </p>
+        </div>
+
+        <div class="product-grid product-grid--bestsellers" id="bestsellers-grid">
+          <!-- Populated dynamically from js/products.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. ABOUT PURE WOOD FURNITURE
+         ========================================================= -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <img
+            src="assets/images/about-craft.webp"
+            alt="Master woodworker hand-planing a mortise-and-tenon joint on solid teak and walnut timber"
+            loading="lazy"
+            width="900"
+            height="1200"
+          >
+        </div>
+
+        <div class="about-content" data-reveal>
+          <span class="eyebrow">Our Philosophy</span>
+          <h2 class="section-title" id="about-heading">
+            Honest Timber. Zero Veneers. Built for Generations.
+          </h2>
+          <p class="about-copy">
+            Born in Mumbai, <strong>Pure Wood Furniture</strong> bridges architectural minimalism
+            with India’s enduring woodworking heritage. Every sofa frame, dining plank, and bed
+            headboard is milled from sustainably sourced, kiln-dried solid hardwood—never particle
+            board, MDF, or synthetic laminates.
+          </p>
+          <p class="about-copy">
+            Because Mumbai’s coastal air demands thoughtful engineering, our timber is seasoned to
+            8–10% moisture content and hand-finished with breathable, zero-VOC botanical oils that
+            age with warm patina year after year.
+          </p>
+
+          <ul class="craft-pillars">
+            <li class="craft-pillar">
+              <img src="assets/icons/timber.svg" alt="" width="28" height="28">
+              <div>
+                <h3>Seasoned Solid Hardwood</h3>
+                <p>FSC-certified Burma teak, Indian walnut &amp; sheesham stabilized for coastal humidity.</p>
+              </div>
+            </li>
+            <li class="craft-pillar">
+              <img src="assets/icons/joinery.svg" alt="" width="28" height="28">
+              <div>
+                <h3>Traditional Joinery</h3>
+                <p>Precision mortise-and-tenon joints engineered for silent, lifelong rigidity.</p>
+              </div>
+            </li>
+            <li class="craft-pillar">
+              <img src="assets/icons/finish.svg" alt="" width="28" height="28">
+              <div>
+                <h3>Botanical Matte Finishes</h3>
+                <p>Hand-rubbed plant oils keep wood pores tactile, warm, and non-toxic for families.</p>
+              </div>
+            </li>
+            <li class="craft-pillar">
+              <img src="assets/icons/delivery.svg" alt="" width="28" height="28">
+              <div>
+                <h3>White-Glove Mumbai Care</h3>
+                <p>Custom sizing consultations, scheduled delivery, and in-room placement by our team.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. CUSTOMER TESTIMONIALS
+         ========================================================= -->
+    <section class="section section--tinted" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <span class="eyebrow">Client Homes</span>
+            <h2 class="section-title" id="testimonials-heading">What Mumbai Homeowners Say</h2>
+          </div>
+          <p class="section-lead">
+            4.9 / 5 average client rating across 240+ custom and signature solid wood commissions.
+          </p>
+        </div>
+
+        <div class="testimonial-grid" id="testimonial-grid">
+          <!-- Populated dynamically from js/products.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. CONTACT SECTION
+         ========================================================= -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-info" data-reveal>
+          <span class="eyebrow">Mumbai Experience Studio</span>
+          <h2 class="section-title" id="contact-heading">Visit Us or Request Custom Sizing</h2>
+          <p class="contact-lead">
+            Experience our timber swatches, bouclé upholstery, and hand-rubbed finishes in person,
+            or message our design desk for bespoke apartment dimensions.
+          </p>
+
+          <!-- Editable Contact Placeholders (replace with final studio details later) -->
+          <dl class="contact-details">
+            <div class="contact-detail-item">
+              <dt>Showroom Address</dt>
+              <dd>Pure Wood Furniture Studio, Bandra West / Lower Parel, Mumbai, Maharashtra 400050, India</dd>
+            </div>
+            <div class="contact-detail-item">
+              <dt>Studio Hours</dt>
+              <dd>Tuesday – Sunday · 11:00 AM to 8:00 PM IST (Monday by appointment)</dd>
+            </div>
+            <div class="contact-detail-item">
+              <dt>Phone</dt>
+              <dd><a href="tel:+919800000000" data-placeholder-contact>+91 98XXX XXXXX (Placeholder)</a></dd>
+            </div>
+            <div class="contact-detail-item">
+              <dt>WhatsApp Concierge</dt>
+              <dd><a href="#contact" data-placeholder-contact>+91 98XXX XXXXX (WhatsApp Placeholder)</a></dd>
+            </div>
+            <div class="contact-detail-item">
+              <dt>Email</dt>
+              <dd><a href="mailto:hello@purewoodfurniture.example" data-placeholder-contact>hello@purewoodfurniture.example</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate data-reveal>
+          <h3 class="contact-form__title">Send an Inquiry</h3>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="contact-name">Full Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="e.g. Aarav Sharma" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-phone">Phone / WhatsApp</label>
+              <input type="tel" id="contact-phone" name="phone" placeholder="+91 98XXX XXXXX" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-interest">Interested In</label>
+              <select id="contact-interest" name="interest">
+                <option value="Living Room Furniture">Living Room Furniture</option>
+                <option value="Dining Table & Seating">Dining Table &amp; Seating</option>
+                <option value="Solid Wood Bed">Solid Wood Bed</option>
+                <option value="Home Office Desk">Home Office Desk</option>
+                <option value="Custom Dimensions / Studio Visit">Custom Dimensions / Studio Visit</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-message">Your Message or Dimensions</label>
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="4"
+              placeholder="Tell us about your room, preferred timber (Teak, Walnut, Sheesham), or preferred time to visit our Mumbai studio..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn--primary btn--full">Request Callback</button>
+          </div>
+
+          <p class="form-feedback" id="contact-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       10. FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand-logo brand-logo--light">
+          <img src="assets/icons/logo-mark.svg" alt="" class="brand-logo__mark" width="32" height="32">
+          <span class="brand-logo__text">
+            <strong>Pure Wood</strong>
+            <small>Furniture · Mumbai</small>
+          </span>
+        </a>
+        <p class="footer-brand__desc">
+          Minimalist solid-wood furniture handcrafted for contemporary Indian homes.
+          Rooted in Mumbai, built to last for decades.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Collection</h3>
+        <ul>
+          <li><a href="#featured" data-footer-filter="living">Living Room</a></li>
+          <li><a href="#featured" data-footer-filter="dining">Dining Room</a></li>
+          <li><a href="#featured" data-footer-filter="bedroom">Bedroom</a></li>
+          <li><a href="#featured" data-footer-filter="office">Home Office</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Studio</h3>
+        <ul>
+          <li><a href="#about">Our Craftsmanship</a></li>
+          <li><a href="#best-sellers">Best Sellers</a></li>
+          <li><a href="#testimonials">Client Stories</a></li>
+          <li><a href="#contact">Mumbai Showroom</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-newsletter">
+        <h3>Journal &amp; Private Previews</h3>
+        <p>Receive seasonal timber releases and studio invitations in Mumbai.</p>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <input type="email" id="newsletter-email" placeholder="Email address" required>
+          <button type="submit" class="btn btn--light btn--sm">Join</button>
+        </form>
+        <p class="newsletter-feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> Pure Wood Furniture, Mumbai. All rights reserved.</p>
+      <p class="footer-bottom__note">Prices inclusive of GST · White-glove delivery across Mumbai Metropolitan Region</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       INTERACTIVE DRAWERS & MODALS
+       ========================================================= -->
+
+  <!-- Backdrop for drawers/modals -->
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside
+    class="drawer drawer--left"
+    id="mobile-nav-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Mobile navigation"
+    hidden
+  >
+    <div class="drawer__header">
+      <span class="drawer__title">Menu</span>
+      <button type="button" class="icon-btn" id="mobile-menu-close" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile links">
+      <a href="#categories" class="mobile-nav__link">Shop by Category</a>
+      <a href="#featured" class="mobile-nav__link">Featured Collection</a>
+      <a href="#best-sellers" class="mobile-nav__link">Best Sellers</a>
+      <a href="#about" class="mobile-nav__link">Craftsmanship</a>
+      <a href="#testimonials" class="mobile-nav__link">Customer Reviews</a>
+      <a href="#contact" class="mobile-nav__link">Mumbai Studio &amp; Contact</a>
+    </nav>
+    <div class="drawer__footer mobile-nav__footer">
+      <p>Mumbai Studio · Free White-Glove Delivery</p>
+      <small>Phone: +91 98XXX XXXXX (Placeholder)</small>
+    </div>
+  </aside>
+
+  <!-- Shopping Bag Drawer -->
+  <aside
+    class="drawer drawer--right"
+    id="cart-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Shopping bag"
+    hidden
+  >
+    <div class="drawer__header">
+      <h2 class="drawer__title">Your Bag (<span id="drawer-cart-count">0</span>)</h2>
+      <button type="button" class="icon-btn" id="cart-close" aria-label="Close shopping bag">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer__body" id="cart-items-container">
+      <!-- Cart items rendered dynamically -->
+    </div>
+
+    <div class="drawer__footer cart-summary" id="cart-summary" hidden>
+      <div class="cart-summary__row">
+        <span>Delivery (Mumbai)</span>
+        <span>Complimentary</span>
+      </div>
+      <div class="cart-summary__row cart-summary__total">
+        <span>Estimated Total</span>
+        <strong id="cart-subtotal">₹0</strong>
+      </div>
+      <button type="button" class="btn btn--primary btn--full" id="checkout-btn">
+        Proceed to Inquiry Checkout
+      </button>
+      <p class="cart-summary__note">
+        Our Mumbai concierge confirms timber grain &amp; delivery slot before billing.
+      </p>
+    </div>
+  </aside>
+
+  <!-- Product Quick-View Modal -->
+  <div
+    class="modal"
+    id="quick-view-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-product-title"
+    hidden
+  >
+    <div class="modal__dialog">
+      <button type="button" class="icon-btn modal__close" id="modal-close" aria-label="Close product preview">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+      <div class="modal__grid" id="modal-content">
+        <!-- Populated dynamically when a user clicks Quick View -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Modular JavaScript (Order matters: products data loads before main UI script) -->
+  <script src="js/products.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
